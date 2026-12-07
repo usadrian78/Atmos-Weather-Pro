@@ -1,31 +1,58 @@
 # 🌦️ Atmos Weather Pro
 
-### 5 Weather Providers. One Powerful Weather App.
+### 5 Weather Providers. 7 Languages. One Powerful Weather App.
 
-![Version](https://img.shields.io/badge/Version-1.1.3-blue)
+![Version](https://img.shields.io/badge/Version-1.1.4-blue)
 ![Android](https://img.shields.io/badge/Android-8.0%2B-green)
+![Languages](https://img.shields.io/badge/Languages-7-orange)
 ![Price](https://img.shields.io/badge/Price-Free-brightgreen)
 ![Ads](https://img.shields.io/badge/Ads-None-success)
-![Subscriptions](https://img.shields.io/badge/Subscriptions-None-success)
 
-Atmos Weather Pro is an advanced, highly customizable Android weather application combining cinematic visuals, premium home screen widgets and advanced meteorological tools.
+Atmos Weather Pro is an advanced, highly customizable Android weather application designed for everyday users and weather enthusiasts.
+
+Experience cinematic visuals, customizable home screen widgets, realistic weather animations and advanced meteorological tools.
 
 **Free to download. No ads. No app subscriptions. No mandatory account.**
 
 ## 📥 Download
 
-[![Download APK](https://img.shields.io/badge/Download-Latest%20APK-blue?style=for-the-badge&logo=android)](https://github.com/usadrian78/Atmos-Weather-Pro/releases/latest)
-
-- [GitHub Releases](https://github.com/usadrian78/Atmos-Weather-Pro/releases)
+- [Download Latest Version – GitHub](https://github.com/usadrian78/Atmos-Weather-Pro/releases/latest)
 - [Official itch.io Page](https://usadrian.itch.io/atmos-weather-pro)
 - [Watch Video Demo](https://www.youtube.com/watch?v=GJhHi8jJMYg)
 
+## 🆕 What's New in Version 1.1.4
+
+**Released: December 7, 2026**
+
+- Support for seven languages.
+- Automatic system language detection.
+- Redesigned Compact and Panorama widgets.
+- Improved widget resizing and responsive layouts.
+- Enhanced clock typography and readability.
+- Improved weather icons and forecast presentation.
+- Color-coded minimum and maximum temperatures.
+- Refined widget backgrounds and information alignment.
+- Shared weather data caching.
+- Various widget compatibility and usability improvements.
+
+## 🌐 Supported Languages
+
+- 🇬🇧 English
+- 🇷🇴 Romanian
+- 🇩🇪 German
+- 🇫🇷 French
+- 🇪🇸 Spanish
+- 🇮🇹 Italian
+- 🇵🇹 Portuguese
+
+The application automatically follows your Android system language, including widgets, settings, localized weather descriptions and app-generated notifications.
+
 ## 🌤️ Advanced Weather Forecasts
 
-- Current weather conditions and feels-like temperature
+- Current weather and feels-like temperature
 - 48-hour hourly forecast
-- Up to 14-day daily forecast
-- Humidity, dew point, visibility and UV index
+- Up to 14-day daily forecast, depending on the provider
+- Humidity, dew point, visibility, cloud coverage and UV index
 - Wind speed, direction and gusts
 - Surface and sea-level atmospheric pressure
 - Built-in barometer support on compatible devices
@@ -39,7 +66,7 @@ Atmos Weather Pro is an advanced, highly customizable Android weather applicatio
 - WeatherAPI
 - Tomorrow.io
 
-### Supported Open-Meteo Models
+### Supported Open-Meteo Model Options
 
 - Best Match
 - ECMWF
@@ -50,28 +77,40 @@ Compare weather providers side by side, independently select current weather and
 
 ## 📱 Premium Home Screen Widgets
 
-Two customizable Android widgets: **Compact and Panorama**.
+Two redesigned and customizable Android widgets: **Compact and Panorama**.
 
 - Real-time clock
-- Phone or selected city time zone
+- Device or selected city time zone
 - Current weather and feels-like temperature
-- Daily minimum and maximum temperatures
+- Colorful weather icons
+- Color-coded daily minimum and maximum temperatures
 - Four-day forecast in Panorama
-- Wind, humidity and atmospheric pressure
-- Manual refresh
-- Adjustable background transparency
+- Wind speed, direction and gusts
+- Humidity and atmospheric pressure
+- Official weather alert display option
+- Manual weather refresh
+- Last update timestamp
+- Weather provider information
+- Resizable layouts
+
+### Widget Customization
+
 - Auto, Cinematic Glass, AMOLED and Minimalist themes
-- Configurable refresh intervals
-- Weather provider and last update information
+- Adjustable background transparency
+- Configurable refresh intervals: 15, 30, 60 or 120 minutes
+- Optional clock, weather alerts and provider information
+
+Widget refresh timing is subject to Android background execution and battery optimization policies.
 
 ## 📡 Advanced Meteorological Tools
 
 - Animated historical weather radar powered by RainViewer
+- Adjustable radar playback speed
 - Airport METAR reports
 - European and US Air Quality Index
 - Interactive weather charts
 - Official weather alerts where supported
-- Sunrise and sunset information
+- Sunrise, sunset and daylight duration
 - Moon phases and estimated illumination
 
 ## 🎨 Premium Visual Experience
@@ -91,24 +130,14 @@ Two customizable Android widgets: **Compact and Panorama**.
 - GPS location and saved cities
 - Custom measurement units
 - Weather station mode
-- Offline access to previously saved weather data
+- Offline access to previously cached weather data
 - Customizable weather notifications
-- English and Romanian language support
-
-## 🆕 What's New in Version 1.1.3
-
-Released: December 6, 2026
-
-- Redesigned Compact and Panorama widgets
-- Real-time widget clock with selectable time zone
-- Customizable widget themes and transparency
-- Four-day widget forecast
-- Configurable widget refresh intervals
+- Automatic language detection
+- Weather provider comparison
+- Automatic fallback provider
 - Optimized Open-Meteo API requests
 - Improved HTTP 429 and 503 error handling
 - Progressive retry intervals
-- Clearer service availability messages
-- Improved fallback provider credential validation
 
 ## 📲 Installation
 
@@ -116,6 +145,8 @@ Released: December 6, 2026
 2. Download the APK from the Assets section.
 3. Allow installation from your browser or file manager if prompted.
 4. Install and launch Atmos Weather Pro.
+
+Existing users can install the new APK over the previous version, provided the application signature matches.
 
 ### System Requirements
 
@@ -135,7 +166,7 @@ Released: December 6, 2026
 
 Data availability, forecast duration, refresh limits and supported features depend on the selected provider and location.
 
-Third-party providers may have separate fees and licensing requirements. Background widget refresh timing is subject to Android system restrictions.
+Third-party providers may have separate fees and licensing requirements.
 
 ## 💬 Feedback & Support
 
@@ -145,11 +176,21 @@ Suggestions, feedback and bug reports are welcome.
 
 ## 📄 Distribution
 
-This repository is the official distribution and support page for Atmos Weather Pro. The application is distributed as a compiled Android APK. Source code is not publicly available.
+This repository is the official distribution and support page for Atmos Weather Pro.
+
+The application is distributed as a compiled Android APK. Source code is not publicly available.
 
 ## ❤️ Support Development
 
-Atmos Weather Pro is free to download and use.
+Atmos Weather Pro is a personal project shared freely with everyone.
+
+- Completely free
+- No advertisements
+- No app subscriptions
+- No mandatory account
+- Optional donations only
+
+If you enjoy the application, consider giving this repository a ⭐ or sharing it with your friends.
 
 Optional donations are welcome through the official itch.io page:
 
@@ -157,6 +198,6 @@ https://usadrian.itch.io/atmos-weather-pro
 
 ---
 
-Developed by **Us Adrian**
+**Developed by Us Adrian 🇷🇴**
 
 **Smart Apps. No Ads. No Subscriptions.**
