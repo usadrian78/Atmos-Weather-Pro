@@ -2,7 +2,7 @@
 
 ### 5 Weather Providers. 7 Languages. One Powerful Weather App.
 
-![Version](https://img.shields.io/badge/Version-1.1.7-blue)
+![Version](https://img.shields.io/badge/Version-1.1.8-blue)
 ![Android](https://img.shields.io/badge/Android-8.0%2B-green)
 ![Languages](https://img.shields.io/badge/Languages-7-orange)
 ![Price](https://img.shields.io/badge/Price-Free-brightgreen)
