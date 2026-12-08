@@ -19,7 +19,18 @@ Experience cinematic visuals, premium home screen widgets, realistic weather ani
 - [Download Latest Version – GitHub](https://github.com/usadrian78/Atmos-Weather-Pro/releases/latest)
 - [Official itch.io Page](https://usadrian.itch.io/atmos-weather-pro)
 - [Watch Video Demo](https://www.youtube.com/watch?v=GJhHi8jJMYg)
+## 🆕 What's New in Version 1.1.8
 
+**Released: December 8, 2026**
+
+This update focuses on fixing and improving personal background customization.
+
+- Fixed an issue where selected personal photos were not displayed as the app background.
+- Restored the functionality of both personal photo selection options.
+- Added a dedicated button to restore the automatic city background.
+- Improved the personal background customization experience.
+
+## 📋 Previous Update – Version 1.1.7
 ## 🆕 What's New in Version 1.1.7
 
 **Released: December 7, 2026**
