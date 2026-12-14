@@ -14,6 +14,26 @@ Experience cinematic visuals, premium home screen widgets, realistic weather ani
 
 **Free to download. No ads. No app subscriptions. No mandatory account.**
 
+## 🆕 What's New in Version 1.1.9
+
+Released: December 14, 2026
+
+A major update focused on radar functionality, location handling and application reliability.
+
+- Redesigned interactive weather radar.
+- Detailed geographical maps with natural colors.
+- Fullscreen radar mode.
+- Interactive zoom, navigation and precipitation animation.
+- Adjustable radar opacity and timeline controls.
+- Improved radar caching and API rate-limit handling.
+- Improved GPS location acquisition.
+- Cleaner location display.
+- Customizable high-temperature alerts.
+- Improved notification scheduling after device restart.
+- Improved background updates and overall stability.
+
+All existing weather providers, widgets, themes, customization options and supported languages are preserved.
+
 ## 📥 Download
 
 - [Download Latest Version – GitHub](https://github.com/usadrian78/Atmos-Weather-Pro/releases/latest)
