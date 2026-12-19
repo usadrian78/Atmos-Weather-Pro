@@ -13,6 +13,36 @@ Atmos Weather Pro is an advanced, highly customizable Android weather applicatio
 Experience cinematic visuals, premium home screen widgets, realistic weather animations and advanced meteorological tools.
 
 **Free to download. No ads. No app subscriptions. No mandatory account.**
+## 🆕 What's New in Version 1.1.10
+
+**Released: December 19, 2026**
+
+This update focuses on improved GPS location detection, automatic address updates and weather refresh reliability.
+
+- Improved automatic GPS location detection.
+- Improved street, district and address recognition.
+- Improved location updates when moving between different city districts.
+- Improved weather refresh handling.
+- Weather information remains visible while GPS location updates are in progress.
+- Improved handling of cached weather data.
+- Improved handling of temporary network and location errors.
+- Improved synchronization between location detection and weather requests.
+- Improved loading indicator behavior.
+
+All existing weather providers, radar functionality, widgets, themes, customization options and seven supported languages are preserved.
+
+### Installation
+
+Existing users can install version 1.1.10 directly over version 1.1.9 without uninstalling the previous version.
+
+### Known Issues
+
+Panorama widget refresh compatibility on Honor devices running Android 17 is currently under investigation.
+
+Feedback and device compatibility reports are welcome.
+
+**Free to download. No ads. No app subscriptions. No mandatory account.**
+
 
 ## 🆕 What's New in Version 1.1.9
 
