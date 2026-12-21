@@ -12,7 +12,39 @@ Atmos Weather Pro is an advanced, highly customizable Android weather applicatio
 
 Experience cinematic visuals, premium home screen widgets, realistic weather animations and advanced meteorological tools.
 
+![Version](https://img.shields.io/badge/Version-1.1.11-blue)
+## 🆕 What's New in Version 1.1.11
+
+**Released: December 21, 2026**
+
+This update introduces a new Extended Weather Widget, providing more weather information directly on your Android home screen.
+
+- Added the new Extended Weather Widget.
+- Modern and compact widget design.
+- Five-hour forecast with individual weather icons and temperatures.
+- Redesigned manual refresh button placement.
+- Large digital clock and local date.
+- Improved widget resizing and responsive layouts.
+- Improved compatibility with different Android screen sizes and launchers.
+- Adjustable background transparency.
+- Improved visual balance and information readability.
+
+All three home screen widgets — Compact, Panorama and Extended — are now available.
+
+All existing weather providers, radar functionality, themes, customization options and seven supported languages are preserved.
+
+### Installation
+
+Existing users can install version 1.1.11 directly over version 1.1.10 without uninstalling the previous version.
+
+### Known Issues
+
+Manual widget refresh compatibility on Honor devices running MagicOS is currently under investigation. The new Extended widget features a redesigned refresh button placement and is available for compatibility testing.
+
+Feedback and device compatibility reports are welcome.
+
 **Free to download. No ads. No app subscriptions. No mandatory account.**
+
 ## 🆕 What's New in Version 1.1.10
 
 **Released: December 19, 2026**
