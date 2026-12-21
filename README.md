@@ -37,12 +37,6 @@ All existing weather providers, radar functionality, themes, customization optio
 
 Existing users can install version 1.1.11 directly over version 1.1.10 without uninstalling the previous version.
 
-### Known Issues
-
-Manual widget refresh compatibility on Honor devices running MagicOS is currently under investigation. The new Extended widget features a redesigned refresh button placement and is available for compatibility testing.
-
-Feedback and device compatibility reports are welcome.
-
 **Free to download. No ads. No app subscriptions. No mandatory account.**
 
 ## 🆕 What's New in Version 1.1.10
