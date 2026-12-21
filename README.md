@@ -1,10 +1,11 @@
 # 🌦️ Atmos Weather Pro
 
-### 5 Weather Providers. 7 Languages. One Powerful Weather App.
+### 5 Weather Providers. 7 Languages. 3 Premium Widgets. One Powerful Weather App.
 
-![Version](https://img.shields.io/badge/Version-1.1.10-blue)
+[![Version](https://img.shields.io/badge/Version-1.1.12-blue)](https://github.com/usadrian78/Atmos-Weather-Pro/releases/tag/v1.1.12)
 ![Android](https://img.shields.io/badge/Android-8.0%2B-green)
 ![Languages](https://img.shields.io/badge/Languages-7-orange)
+![Widgets](https://img.shields.io/badge/Widgets-3-purple)
 ![Price](https://img.shields.io/badge/Price-Free-brightgreen)
 ![Ads](https://img.shields.io/badge/Ads-None-success)
 
@@ -12,7 +13,41 @@ Atmos Weather Pro is an advanced, highly customizable Android weather applicatio
 
 Experience cinematic visuals, premium home screen widgets, realistic weather animations and advanced meteorological tools.
 
-[![Version](https://img.shields.io/badge/Version-1.1.11-blue)](https://github.com/usadrian78/Atmos-Weather-Pro/releases/tag/v1.1.11)
+**Free to download. No ads. No app subscriptions. No mandatory account.**
+
+## 📥 Download
+
+- [Download Latest Version – GitHub](https://github.com/usadrian78/Atmos-Weather-Pro/releases/latest)
+- [Official itch.io Page](https://usadrian.itch.io/atmos-weather-pro)
+- [Watch Video Demo](https://www.youtube.com/watch?v=GJhHi8jJMYg)
+
+## 🆕 What's New in Version 1.1.12
+
+**Released: December 21, 2026**
+
+This update focuses on improving manual weather refresh reliability across all three home screen widgets.
+
+- Improved manual refresh handling for Compact, Panorama and Extended widgets.
+- Added immediate visual feedback when pressing the refresh button.
+- Improved handling of simultaneous refresh requests.
+- Improved cached weather data handling.
+- Improved feedback for network errors and API limitations.
+- Preserved existing API rate limits and caching mechanisms.
+
+### Compatibility
+
+Successfully tested on:
+
+- Motorola Edge 30 Fusion – Android 14
+- Motorola G75 – Android 16
+
+Honor MagicOS compatibility confirmation is still pending.
+
+### Installation
+
+Existing users can install version 1.1.12 directly over version 1.1.11 without uninstalling the previous version.
+
+All existing weather providers, radar functionality, widgets, themes, customization options and seven supported languages are preserved.
 ## 🆕 What's New in Version 1.1.11
 
 **Released: December 21, 2026**
