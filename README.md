@@ -12,7 +12,7 @@ Atmos Weather Pro is an advanced, highly customizable Android weather applicatio
 
 Experience cinematic visuals, premium home screen widgets, realistic weather animations and advanced meteorological tools.
 
-![Version](https://img.shields.io/badge/Version-1.1.11-blue)
+[![Version](https://img.shields.io/badge/Version-1.1.11-blue)](https://github.com/usadrian78/Atmos-Weather-Pro/releases/tag/v1.1.11)
 ## 🆕 What's New in Version 1.1.11
 
 **Released: December 21, 2026**
