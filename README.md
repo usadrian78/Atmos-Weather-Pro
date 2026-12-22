@@ -2,7 +2,7 @@
 
 ### 5 Weather Providers. 7 Languages. 3 Premium Widgets. One Powerful Weather App.
 
-[![Version](https://img.shields.io/badge/Version-1.1.12-blue)](https://github.com/usadrian78/Atmos-Weather-Pro/releases/tag/v1.1.12)
+[![Version](https://img.shields.io/github/v/release/usadrian78/Atmos-Weather-Pro?label=Version&color=blue)](https://github.com/usadrian78/Atmos-Weather-Pro/releases/latest)
 ![Android](https://img.shields.io/badge/Android-8.0%2B-green)
 ![Languages](https://img.shields.io/badge/Languages-7-orange)
 ![Widgets](https://img.shields.io/badge/Widgets-3-purple)
@@ -20,7 +20,31 @@ Experience cinematic visuals, premium home screen widgets, realistic weather ani
 - [Download Latest Version – GitHub](https://github.com/usadrian78/Atmos-Weather-Pro/releases/latest)
 - [Official itch.io Page](https://usadrian.itch.io/atmos-weather-pro)
 - [Watch Video Demo](https://www.youtube.com/watch?v=GJhHi8jJMYg)
+## 🆕 What's New in Version 1.1.13
 
+**Released: December 22, 2026**
+
+This update focuses on improved weather forecast presentation, precipitation information, localization and interface readability.
+
+- Added weather condition icons to daily forecasts.
+- Added hourly and daily precipitation probabilities.
+- Added daily precipitation amounts in millimeters, where available.
+- Improved daily forecast layout and readability.
+- Improved OpenWeatherMap forecast presentation.
+- Added clearer information about 3-hour forecast intervals.
+- Improved weekday and date formatting across all seven supported languages.
+- Improved layout compatibility with smaller screens and larger font sizes.
+- Improved interface updates when switching languages.
+
+All five weather providers, four Open-Meteo model options, three home screen widgets, radar functionality, weather alerts, themes and customization options are preserved.
+
+### Installation
+
+Existing users can install version 1.1.13 directly over version 1.1.12 without uninstalling the previous version.
+
+### Download
+
+[Download Atmos Weather Pro – Latest Version](https://github.com/usadrian78/Atmos-Weather-Pro/releases/latest)
 ## 🆕 What's New in Version 1.1.12
 
 **Released: December 21, 2026**
